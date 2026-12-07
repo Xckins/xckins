@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>我的演唱会记录</title>
+  <style>
+    :root{--bg:#0f0e17;--card:#1b1a27;--line:#2e2c40;--text:#f4f2ff;--muted:#9b97b5;--accent:#ff6b9d;--accent2:#7c5cff}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6}
+    .page{width:min(100% - 32px,860px);margin:0 auto;padding:56px 0 80px}
+    header{text-align:center;margin-bottom:44px}
+    header h1{font-size:clamp(32px,6vw,52px);margin:0;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+    header p{color:var(--muted);margin:10px 0 0}
+    .stats{display:flex;justify-content:center;gap:12px;margin-top:22px;flex-wrap:wrap}
+    .stats div{border:1px solid var(--line);border-radius:14px;padding:12px 20px;min-width:110px}
+    .stats b{display:block;font-size:24px;color:var(--accent)}
+    .stats span{font-size:12px;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .2s}
+    .card:hover{transform:translateY(-4px)}
+    .cover{height:150px;display:flex;align-items:center;justify-content:center;font-size:48px;background:linear-gradient(135deg,var(--accent2),var(--accent))}
+    .body{padding:16px 18px 20px}
+    .tag{font-size:11px;letter-spacing:.1em;color:var(--accent);text-transform:uppercase}
+    .card h2{font-size:18px;margin:6px 0 8px}
+    .meta{font-size:13px;color:var(--muted);margin:3px 0}
+    .note{margin-top:10px;font-size:13px;border-top:1px solid var(--line);padding-top:10px}
+    footer{text-align:center;color:var(--muted);font-size:12px;margin-top:56px}
+    @media(max-width:520px){.page{padding-top:36px}.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>我的演唱会记录</h1>
+      <p>看过的每一场现场，都留在这里</p>
+      <div class="stats">
+        <div><b id="count">0</b><span>场演出</span></div>
+        <div><b id="cities">0</b><span>个城市</span></div>
+      </div>
+    </header>
+
+    <main class="grid" id="list"></main>
+
+    <footer>Made with vibe coding · 持续更新中</footer>
+  </div>
+
+  <script>
+    // ====== 在这里改成你自己的演唱会 ======
+    // 每场演出复制一段，注意每行末尾有逗号
+    const concerts = [
+      {
+        artist: '示例歌手 A',
+        title: '示例巡回演唱会',
+        date: '2024-05-18',
+        city: '上海',
+        venue: '示例体育馆',
+        emoji: '🎤',
+        note: '最喜欢的一首是……现场太震撼了。'
+      },
+      {
+        artist: '示例乐队 B',
+        title: '示例专场',
+        date: '2025-08-02',
+        city: '北京',
+        venue: '示例演唱会场',
+        emoji: '🎸',
+        note: '和朋友一起去的，安可环节哭了。'
+      },
+      {
+        artist: '示例歌手 C',
+        title: '示例世界巡演',
+        date: '2026-03-10',
+        city: '东京',
+        venue: '示例穹顶',
+        emoji: '✨',
+        note: '第一次出国看演唱会。'
+      }
+    ];
+    // =====================================
+
+    // 按日期从新到旧排序
+    concerts.sort((a, b) => b.date.localeCompare(a.date));
+
+    document.getElementById('count').textContent = concerts.length;
+    document.getElementById('cities').textContent = new Set(concerts.map(c => c.city)).size;
+
+    document.getElementById('list').innerHTML = concerts.map(c => `
+      <article class="card">
+        <div class="cover">${c.emoji}</div>
+        <div class="body">
+          <div class="tag">${c.artist}</div>
+          <h2>${c.title}</h2>
+          <p class="meta">📅 ${c.date}</p>
+          <p class="meta">📍 ${c.city} · ${c.venue}</p>
+          <p class="note">${c.note}</p>
+        </div>
+      </article>
+    `).join('');
+  </script>
+</body>
+</html>
