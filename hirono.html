@@ -1,0 +1,391 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2487.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!doctype html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="utf-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="theme-color" content="#e8eae3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;HIRONO · Between Places | ISLANDS&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>:root{--bg:#e8eae3;--paper:#f8f7f1;--ink:#26342f;--muted:#69776f;--line:#cdd3c9;--green:#344b40;--gold:#b9a984}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>*{box-sizing:border-box}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>html{scroll-behavior:smooth}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>button,a{font:inherit}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>a{color:inherit}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.page{width:min(100% - 32px,780px);margin:auto}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.top{height:64px;display:flex;align-items:center;justify-content:space-between;gap:12px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.brand{font-weight:900;font-size:18px;letter-spacing:.16em;text-decoration:none}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.right{display:flex;gap:12px;align-items:center}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.back{font-size:13px;text-decoration:none;color:var(--muted)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.lang{display:flex;padding:2px;border:1px solid var(--line);border-radius:99px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.lang button{border:0;background:transparent;color:var(--muted);padding:4px 11px;border-radius:99px;cursor:pointer;font-size:12px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.lang button[aria-pressed=true]{background:var(--green);color:white}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero{overflow:hidden;border-radius:18px;box-shadow:0 16px 36px #26342f22}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero img{display:block;width:100%;height:auto}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.event-meta{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:20px 2px 4px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.event-meta strong{font-size:17px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.event-meta span{font-size:12px;letter-spacing:.08em;color:var(--muted)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.event-meta .pill{border:1px solid var(--green);color:var(--green);border-radius:99px;padding:7px 12px;font-weight:700;white-space:nowrap}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.section{padding:46px 0;border-bottom:1px solid var(--line)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.kicker{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.section h1,.section h2{margin:6px 0 0;line-height:1.13;letter-spacing:-.04em}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.section h1{font-size:clamp(31px,5vw,47px)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.section h2{font-size:clamp(26px,4vw,36px)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.section p{color:var(--muted);margin:11px 0 0}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:25px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.step{padding:20px;background:var(--paper);border:1px solid var(--line);border-radius:14px;min-height:120px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.step .num{display:block;color:#8c9d90;font-size:12px;font-weight:800;margin-bottom:14px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.step b{display:block;font-size:16px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.step small{color:var(--muted);font-size:13px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.formbox{margin-top:18px;padding:22px;background:var(--green);border-radius:14px;color:#fff;display:flex;justify-content:space-between;gap:20px;align-items:center}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.formbox b{font-size:17px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.formbox p{color:#dce5dc;font-size:13px;margin:4px 0 0}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 18px;border-radius:99px;border:1px solid var(--green);background:var(--green);color:#fff;text-decoration:none;font-weight:700;font-size:13px;white-space:nowrap;cursor:pointer}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn.light{background:#f4f1e6;color:var(--green);border-color:#f4f1e6}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.community{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;padding:14px 18px;border:1px solid var(--line);border-radius:12px;background:var(--paper);text-decoration:none;font-size:14px;font-weight:700;color:var(--green)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.community:hover{border-color:var(--green)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.products-head{display:flex;align-items:end;justify-content:space-between;gap:12px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.slider-controls{display:flex;gap:6px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.slider-controls button{height:36px;width:36px;border-radius:50%;border:1px solid var(--line);background:var(--paper);color:var(--green);cursor:pointer;font-size:22px;line-height:1}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.slider{display:flex;gap:13px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:22px;padding-bottom:5px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.slider::-webkit-scrollbar{display:none}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.product{scroll-snap-align:start;flex:0 0 180px;min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;padding:8px;transition:transform .15s}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.product:hover{transform:translateY(-3px)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.art{position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;aspect-ratio:1;border-radius:9px;background:#e9ebe4}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.art img{width:100%;height:100%;object-fit:contain;object-position:center}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.product-body{padding:10px 4px 6px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.product-body small{display:block;text-transform:uppercase;letter-spacing:.12em;font-size:10px;color:var(--muted)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.product-body b{display:block;font-size:14px;min-height:36px;margin:5px 0 8px;line-height:1.3}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.product-body span{color:var(--green);font-size:12px;font-weight:700}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.rules{list-style:none;padding:0;margin:22px 0 0;counter-reset:rule}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.rules li{counter-increment:rule;border-top:1px solid var(--line);padding:13px 0;display:grid;grid-template-columns:25px 1fr;gap:4px;font-size:13px;color:#4b5c53}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.rules li::before{content:counter(rule,decimal-leading-zero);font-size:11px;font-weight:800;color:#8c9d90}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.rules li:last-child{border-bottom:1px solid var(--line)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>footer{display:flex;justify-content:space-between;gap:15px;padding:25px 0 55px;color:var(--muted);font-size:12px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>footer a{text-decoration:none}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media(max-width:620px){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.page{width:min(100% - 24px,480px)}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.top{height:56px}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.brand{font-size:14px}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.right{gap:5px}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.back{font-size:11px}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.lang button{padding:4px 8px}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.hero{border-radius:12px}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.event-meta{align-items:flex-start}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.event-meta strong{font-size:14px}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.event-meta span{font-size:11px}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.event-meta .pill{font-size:10px;padding:5px 8px}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.section{padding:36px 0}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.steps{grid-template-columns:1fr;gap:8px}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.step{min-height:0;padding:13px 16px;display:grid;grid-template-columns:34px 1fr;gap:0 8px}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.step .num{grid-row:span 2;margin:0}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.step b{font-size:15px}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.step small{font-size:12px}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.formbox{display:block}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.formbox .btn{margin-top:14px;width:100%}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.product{flex-basis:148px}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>footer{display:block}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>footer a{display:block;margin-top:6px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media(prefers-reduced-motion:reduce){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>html{scroll-behavior:auto}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.product{transition:none}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="page"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;header class="top"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;a class="brand" href="https://islands.club/"&gt;ISLANDS&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="right"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a class="back" href="https://islands.club/" data-i="back"&gt;← Home&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lang" aria-label="Language"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button id="en" aria-pressed="true"&gt;EN&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button id="zh" aria-pressed="false"&gt;中文&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="hero"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;img src="https://assets.islandsassets.com/admin-upload/fFXzMr4KDh3.jpeg?imginfo=w1024,h1024" alt="HIRONO Between Places Series"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="event-meta"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;strong data-i="meta"&gt;HIRONO · Between Places&lt;/strong&gt;&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span data-i="date"&gt;1–7 DEC 2026 · GMT+8&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;span class="pill" data-i="prize"&gt;3 WINNERS&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;main&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;section class="section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="kicker" data-i="how"&gt;HOW TO ENTER&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1 data-i="headline"&gt;Invite 3 friends. Enter the draw.&lt;/h1&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="steps"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="step"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="num"&gt;01&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;b data-i="step1"&gt;Invite 3 new users&lt;/b&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;small data-i="step1s"&gt;They register during the event.&lt;/small&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="step"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="num"&gt;02&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;b data-i="step2"&gt;Record the IDs&lt;/b&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;small data-i="step2s"&gt;Yours + all 3 invitees’ ISLANDS IDs.&lt;/small&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="step"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="num"&gt;03&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;b data-i="step3"&gt;Enter the draw&lt;/b&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;small data-i="step3s"&gt;3 winners · 1 blind box each.&lt;/small&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="formbox"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;b data-i="form"&gt;Register your invitation&lt;/b&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p data-i="formSub"&gt;Submit IDs in the Google form.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;a class="btn light" data-i="formGo"</p>
+<p class="p1"><span class="Apple-converted-space">             </span>href="https://docs.google.com/forms/d/e/1FAIpQLSf5E2sxMrRiy5mWnNMiPmDNKGFnKAkrxMLtjqzRbwlC39tYww/viewform"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Open Google form ↗</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a class="community"</p>
+<p class="p1"><span class="Apple-converted-space">           </span>href="https://chat.whatsapp.com/GJd4DDVJJ7TFCzTOjZpAo2"</p>
+<p class="p1"><span class="Apple-converted-space">           </span>target="_blank" rel="noopener noreferrer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span data-i="community"&gt;Join the WhatsApp community&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span aria-hidden="true"&gt;↗&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;section class="section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="products-head"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="kicker" data-i="explore"&gt;HIRONO PLUSH&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h2 data-i="products"&gt;Swipe to explore&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="slider-controls"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button id="prev" aria-label="Previous product"&gt;‹&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button id="next" aria-label="Next product"&gt;›&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="slider" id="slider"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;a class="product" href="https://islands.club/spu?id=1070422091305641188&amp;amp;_region=MY&amp;amp;_lang=en" target="_blank" rel="noopener noreferrer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="art"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;img src="https://assets.islandsassets.com/admin-upload/fFXzMr4KDh3.jpeg?imginfo=w1024,h1024"</p>
+<p class="p1"><span class="Apple-converted-space">                   </span>alt="HIRONO Between Places Series" loading="lazy" decoding="async"</p>
+<p class="p1"><span class="Apple-converted-space">                   </span>style="object-fit:cover;object-position:75% center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="product-body"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;small data-i="series"&gt;PLUSH BLIND BOX&lt;/small&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;b data-i="p0"&gt;Between Places Series&lt;/b&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span data-i="view"&gt;View on ISLANDS ↗&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/a&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;a class="product" href="https://islands.club/spu?id=941673406082847633&amp;amp;_region=MY&amp;amp;_lang=en" target="_blank" rel="noopener noreferrer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="art"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;img src="https://www.popculturedepot.com/cdn/shop/files/1_4e95456a-3d41-4aec-af33-6c6fa7aa3f99.jpg?v=1766502799&amp;amp;width=1946"</p>
+<p class="p1"><span class="Apple-converted-space">                   </span>alt="Road Journal Series" loading="lazy" decoding="async"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="product-body"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;small data-i="series"&gt;PLUSH BLIND BOX&lt;/small&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;b data-i="p1"&gt;Road Journal Series&lt;/b&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span data-i="view"&gt;View on ISLANDS ↗&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/a&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;a class="product" href="https://islands.club/spu?id=941722199058864080&amp;amp;_region=MY&amp;amp;_lang=en" target="_blank" rel="noopener noreferrer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="art"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;img src="https://prod-america-res.popmart.com/default/20251212_180915_199279____9_hirono-road-journal-series-plush-doll-pendant-blind-box_plush-toys_details_pop-mart-us_____1200x1620.jpg?x-oss-process=image%2Fformat%2Cwebp"</p>
+<p class="p1"><span class="Apple-converted-space">                   </span>alt="Woven Woods" loading="lazy" decoding="async"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="product-body"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;small data-i="figure"&gt;PLUSH PENDANT&lt;/small&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;b data-i="p2"&gt;Woven Woods&lt;/b&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span data-i="view"&gt;View on ISLANDS ↗&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/a&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;a class="product" href="https://islands.club/spu?id=941722132486820226&amp;amp;_region=MY&amp;amp;_lang=en" target="_blank" rel="noopener noreferrer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="art"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;img src="https://media.karousell.com/media/photos/products/2026/3/27/hirono_road_journal_into_fogwi_1774604138_edb1d97d.jpg"</p>
+<p class="p1"><span class="Apple-converted-space">                   </span>alt="Into Fogwild" loading="lazy" decoding="async"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="product-body"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;small data-i="plush"&gt;PLUSH PENDANT&lt;/small&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;b data-i="p3"&gt;Into Fogwild&lt;/b&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span data-i="view"&gt;View on ISLANDS ↗&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/a&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;a class="product" href="https://islands.club/spu?id=989934114268289128&amp;amp;_region=MY&amp;amp;_lang=en" target="_blank" rel="noopener noreferrer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="art"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;img src="https://images.stockx.com/images/Pop-Mart-Hirono-x-Kodak-Click-Bear-Plush-Doll-Pendant.jpg?auto=compress&amp;amp;bg=FFFFFF&amp;amp;dpr=2&amp;amp;fit=fill&amp;amp;fm=webp&amp;amp;h=500&amp;amp;q=90&amp;amp;trim=color&amp;amp;updated_at=1780498055&amp;amp;w=700"</p>
+<p class="p1"><span class="Apple-converted-space">                   </span>alt="Hirono × Kodak Click Bear" loading="lazy" decoding="async"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="product-body"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;small data-i="pendant"&gt;PLUSH PENDANT&lt;/small&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;b data-i="p4"&gt;Hirono × Kodak Click Bear&lt;/b&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span data-i="view"&gt;View on ISLANDS ↗&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;section class="section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="kicker" data-i="details"&gt;DETAILS&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2 data-i="rulesTitle"&gt;Rules&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;ol class="rules"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li data-i="rule1"&gt;1–7 Dec 2026, GMT+8. Invite at least 3 people who register for ISLANDS for the first time during the event.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li data-i="rule2"&gt;Submit your ISLANDS ID and each invitee’s ISLANDS ID in the Google form by 7 Dec.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li data-i="rule3"&gt;One eligible inviter gets one draw entry. Duplicate accounts, self-invites and false registrations are excluded.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li data-i="rule4"&gt;After verification, 3 distinct winners will be drawn at random. Each receives one random HIRONO Between Places blind box.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li data-i="rule5"&gt;ISLANDS will contact winners about delivery. Product images are for reference; styles cannot be chosen.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/ol&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/main&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;footer&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;span&gt;© ISLANDS · HIRONO&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;a href="https://islands.club/" data-i="back2"&gt;Back to ISLANDS ↗&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/footer&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const copy = {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>en: {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>back: '← Home',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>meta: 'HIRONO · Between Places',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>date: '1–7 DEC 2026 · GMT+8',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>prize: '3 WINNERS',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>how: 'HOW TO ENTER',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>headline: 'Invite 3 friends. Enter the draw.',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>step1: 'Invite 3 new users',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>step1s: 'They register during the event.',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>step2: 'Record the IDs',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>step2s: 'Yours + all 3 invitees’ ISLANDS IDs.',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>step3: 'Enter the draw',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>step3s: '3 winners · 1 blind box each.',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>form: 'Register your invitation',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>formSub: 'Submit IDs in the Google form.',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>formGo: 'Open Google form ↗',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>community: 'Join the WhatsApp community',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>explore: 'HIRONO PLUSH',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>products: 'Swipe to explore',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>series: 'PLUSH BLIND BOX',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>figure: 'PLUSH PENDANT',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>plush: 'PLUSH PENDANT',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>pendant: 'PLUSH PENDANT',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>p0: 'Between Places Series',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>p1: 'Road Journal Series',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>p2: 'Woven Woods',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>p3: 'Into Fogwild',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>p4: 'Hirono × Kodak Click Bear',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>view: 'View on ISLANDS ↗',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>details: 'DETAILS',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>rulesTitle: 'Rules',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>rule1: '1–7 Dec 2026, GMT+8. Invite at least 3 people who register for ISLANDS for the first time during the event.',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>rule2: 'Submit your ISLANDS ID and each invitee’s ISLANDS ID in the Google form by 7 Dec.',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>rule3: 'One eligible inviter gets one draw entry. Duplicate accounts, self-invites and false registrations are excluded.',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>rule4: 'After verification, 3 distinct winners will be drawn at random. Each receives one random HIRONO Between Places blind box.',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>rule5: 'ISLANDS will contact winners about delivery. Product images are for reference; styles cannot be chosen.',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>back2: 'Back to ISLANDS ↗'</p>
+<p class="p1"><span class="Apple-converted-space">      </span>},</p>
+<p class="p1"><span class="Apple-converted-space">      </span>zh: {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>back: '← 首页',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>meta: 'HIRONO · 风止之处',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>date: '2026 年 12 月 1–7 日 · GMT+8',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>prize: '抽 3 人',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>how: '参与方式',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>headline: '邀请 3 位新朋友，参与抽奖。',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>step1: '邀请 3 位新用户',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>step1s: '活动期间完成首次注册。',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>step2: '记录用户 ID',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>step2s: '你的 ID ＋ 3 位受邀人的 ID。',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>step3: '参与抽奖',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>step3s: '抽 3 人 · 每人 1 盒盲盒。',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>form: '登记邀请',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>formSub: '在 Google 表单填写用户 ID。',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>formGo: '打开 Google 表单 ↗',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>community: '加入 WhatsApp 活动社群',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>explore: '小野毛绒',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>products: '左右滑动查看',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>series: '毛绒盲盒',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>figure: '毛绒挂件',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>plush: '毛绒挂件',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>pendant: '毛绒挂件',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>p0: '风止之处系列',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>p1: '公路日志系列',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>p2: '纤维森林',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>p3: '雾野将至',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>p4: '小野 × Kodak Click Bear',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>view: '前往 ISLANDS 商品页 ↗',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>details: '活动说明',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>rulesTitle: '规则',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>rule1: '活动时间：2026 年 12 月 1–7 日（GMT+8）。邀请至少 3 位此前未注册 ISLANDS 的朋友在活动期内首次注册。',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>rule2: '请在 12 月 7 日前，通过 Google 表单填写你的 ISLANDS ID 和每位受邀人的 ISLANDS ID。',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>rule3: '每位达标邀请人获得 1 次抽奖资格。重复账号、自我邀请及虚假注册不计入。',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>rule4: '核验后随机抽出 3 位不同获奖者，每人获赠 1 个 HIRONO 风止之处系列盲盒，款式随机。',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>rule5: 'ISLANDS 将联系获奖者确认配送。商品图片仅供参考，款式不可指定。',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>back2: '返回 ISLANDS ↗'</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>let lang = 'en';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>try {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>lang = localStorage.getItem('hirono-event-lang') === 'zh' ? 'zh' : 'en';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>} catch (e) {}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function render() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.querySelectorAll('[data-i]').forEach(el =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>el.textContent = copy[lang][el.dataset.i];</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById('en').setAttribute('aria-pressed', String(lang === 'en'));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById('zh').setAttribute('aria-pressed', String(lang === 'zh'));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById('en').addEventListener('click', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>lang = 'en';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>try { localStorage.setItem('hirono-event-lang', lang); } catch (e) {}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>render();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById('zh').addEventListener('click', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>lang = 'zh';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>try { localStorage.setItem('hirono-event-lang', lang); } catch (e) {}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>render();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById('prev').addEventListener('click', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById('slider').scrollBy({left:-248,behavior:'smooth'});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById('next').addEventListener('click', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById('slider').scrollBy({left:248,behavior:'smooth'});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>render();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
